@@ -9,4 +9,4 @@ This game holds true to my time working at a pub during my teens/early-20s. As y
 Players: Singleplayer\
 Perspective: 2.5D\
 Theme: Pub work\
-Main Mechanic: Time limit for customer service\
+Main Mechanic: Time limit for customer service
