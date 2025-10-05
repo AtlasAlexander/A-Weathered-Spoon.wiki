@@ -16,12 +16,13 @@ Main Mechanic: Time limit for customer service
 Casual, RPG, Simulation, Indie
 
 ### Target Audience & Rating (pending)
+I'm aiming for a slightly more mature audience of people aiming to get into work or wanting to switch jobs. Mid-teens and up, those whom are developing more complex emotions and understanding that not everyone is as simple as they once thought.
+
 With flirtation, crude humour and mature topics like self-harm, sexual assault, abuse, child abandonment, etc. I'm expecting at a minimum:\
 PEGI 12, ESRB TEEN\
 More likely:\
-PEGI 16, ESRB MATURE 17+\
+PEGI 16, ESRB MATURE 17+
 
-This is exactly my target audience, aiming for a slightly more mature audience of people aiming to get into work or wanting to switch jobs. Mid-teens and up.
 
 ### Unique Selling Point
 To start, there aren't many pub-simulators, let alone a cozy pub sim. In a market of so-called "cozy games", there aren't many depictions of coziness in mundane life. Additionally, in those cozy games, you have rather shallow, 1-note characters that exist for one purpose, and that's it. In A Wethered Spoon, the characters have much more depth and complexity. It's a game where you can learn to genuinely understand why some people are the way they are.
